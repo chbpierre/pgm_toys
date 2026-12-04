@@ -76,7 +76,7 @@ with st.container():
         with col5:
             dt_vencimento = st.date_input(
                 'Vencimento',
-                min_value=date(2010, 1, 1),
+                min_value=date(1990, 1, 1),
                 max_value='today',
                 format="DD.MM.YYYY",
                 value=None
@@ -85,7 +85,7 @@ with st.container():
         with col6:
             dt_inscricao = st.date_input(
                 'Inscrição',
-                min_value=date(2010, 1, 1),
+                min_value=date(1990, 1, 1),
                 max_value='today',
                 format="DD.MM.YYYY",
                 value=None
