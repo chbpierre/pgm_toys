@@ -97,7 +97,7 @@ with st.container():
                 min_value=date(1995, 1, 1),
                 max_value='today',
                 format="DD.MM.YYYY",
-                value=date(1995, 1, 1)
+                value=None
                 )
 
         with col8:
