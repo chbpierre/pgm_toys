@@ -79,7 +79,7 @@ with st.container():
                 min_value=date(1990, 1, 1),
                 #max_value='today',
                 format="DD.MM.YYYY",
-                value=None
+                value=date(1990, 1, 1)
                 )
             
         with col6:
