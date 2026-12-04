@@ -76,37 +76,37 @@ with st.container():
         with col5:
             dt_vencimento = st.date_input(
                 'Vencimento',
-                min_value=date(1990, 1, 1),
+                min_value=date(1995, 1, 1),
                 #max_value='today',
                 format="DD.MM.YYYY",
-                value=date(1990, 1, 1)
+                value=date(1995, 1, 1)
                 )
             
         with col6:
             dt_inscricao = st.date_input(
                 'Inscrição',
-                min_value=date(1990, 1, 1),
+                min_value=date(1995, 1, 1),
                 max_value='today',
                 format="DD.MM.YYYY",
-                value=None
+                value=date(1995, 1, 1)
                 )
 
         with col7:
             dt_parcelamento = st.date_input(
                 'Parcelamento',
-                min_value=date(2010, 1, 1),
+                min_value=date(1995, 1, 1),
                 max_value='today',
                 format="DD.MM.YYYY",
-                value=None
+                value=date(1995, 1, 1)
                 )
 
         with col8:
             dt_despacho = st.date_input(
                 'Despacho',
-                min_value=date(2010, 1, 1),
+                min_value=date(1995, 1, 1),
                 max_value='today',
                 format="DD.MM.YYYY",
-                value=None
+                value=date(1995, 1, 1)
                 )
 
         with col9:
